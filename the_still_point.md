@@ -24,7 +24,7 @@ She closed it. The sound echoed off concrete.
 
 "Yes. It was."
 
-She waited until he turned around. He looked terrible. Beautiful and terrible.
+She waited until he turned around. His cheekbones were sharper than she remembered, and the skin beneath his eyes had gone the color of a bruise. But his hands moved with that old certainty---quick, exact, alive---and she hated that she still found that beautiful.
 
 "I want to know what's worth this," she said. "What's worth us."
 
@@ -88,7 +88,7 @@ She sighed. "If you observe a quantum system continuously, it can't change state
 
 "Stuck," Marcus repeated. "Frozen. Still."
 
-Lena felt something cold move through her chest. "Marcus. What is this machine?"
+Lena's hands went still in her lap. She became aware of her own breathing---the rhythm of it, the relentless forward motion of air in and out of her lungs. "Marcus. What is this machine?"
 
 "It's an observer." He stroked the optical array almost tenderly. "A perfect observer. It measures every quantum system inside its field simultaneously and continuously. Every particle. Every interaction. Every fluctuation in the quantum foam."
 
@@ -127,6 +127,10 @@ He walked to a panel on the side of the machine. There was a switch there, crude
 "Mode Two severs the anchor. Full four-dimensional stillness. No tether. No reference frame."
 
 He paused.
+
+"Relativity says there's no such thing as absolute rest. I know. The math shouldn't allow it. But the equations---" He rubbed his forehead. "They point somewhere the physics hasn't gone yet. Somewhere outside the framework. All I can tell you is what the model predicts."
+
+"Which is?"
 
 "If you stop completely---in all dimensions---you stay exactly where you are. But Earth doesn't. The planet moves at 30 kilometers per second around the Sun. The Sun at 220 kilometers per second around the galaxy. In the first millisecond, the Earth would move over 200 meters. The machine, the building, the ground---everything would tear away from you. And then you'd float. In nothing. Forever. Because nothing in the universe could set you in motion again. No force reaches you. No time passes. You simply... are. For eternity."
 
@@ -218,29 +222,29 @@ She tried to pull him upright. He wouldn't stand. He pressed his forehead agains
 
 It came out in pieces. Not a narrative---language is sequential, and what he had experienced was not.
 
-"Spacetime is a membrane," he said. "I could see it. From outside. It looks---Lena, it looks thin. So thin. A film. Like surface tension over water. Like skin stretched over a wound that never healed. Everything we know. Everything that moves and changes and happens. It's on the surface. And underneath---"
+"It's a---" He stopped. Started again. "Spacetime. It's a membrane. I could---I was outside it, Lena. Looking at it." He pressed his fists against the concrete. "It's so thin. You can't---there's no word for how thin. Like surface tension. Like skin over a wound that never---" His breath caught. "Everything. Everything we know. It's on the surface. A film. And underneath---"
 
 "Underneath what?"
 
 He looked at her. His hands wouldn't stop shaking.
 
-"Something lives there. Something that has never moved. It doesn't experience time. It doesn't experience anything the way we mean it. It was there before the universe started and it will be there after everything ends. It is the stillness. Not a thing in the stillness. The stillness itself. The default. The ground state."
+"I could hear it," he said. Then he shook his head. "No. Not hear. There's no---the words are wrong. Every word I have is wrong. It's like trying to describe a color to someone who---" He made a sound that was almost a laugh. "Something is there. Something that has never moved. It doesn't---it doesn't experience. Not time, not space, not anything we---" He grabbed at the air as if the right word were floating just out of reach. "It's not *in* the stillness. It *is* the stillness. The way water isn't in wet. The default. The ground state. The thing that was there before the universe started being loud."
 
 "Marcus, you were in the field for three seconds. Your brain was under enormous---"
 
-"It wasn't three seconds." His voice cracked. "I was conscious. The whole time. The moment stretched. It stretched until it was flat, until it was a surface I could see across, and I---" He pressed his palms against his eyes. "You don't understand the proportions. That's the part I can't make you---"
+"I tasted the shape of it." His voice cracked. He didn't seem to notice the sentence made no sense. "It wasn't three seconds. I was conscious. The whole time. The moment---it stretched. It stretched until it was flat, until it was a surface I could see across, and I---" He pressed his palms against his eyes. "The proportions. That's the part I can't---there's no analogy. Every analogy is too small."
 
 He pulled himself up to sitting, leaned against the base of the machine. His body wouldn't stop---rocking, drumming his fingers against his knees, shifting his weight.
 
-"We're nothing," he said. "All of it. Every galaxy. Every star. Every photon and neutrino. A rounding error. A thin scream of motion in an infinite silence. A tremor on the surface of an ocean that has no floor. We are the anomaly, Lena. The stillness is the rule. Everything that moves, everything that lives---it's so small against the backdrop of what doesn't move that it barely qualifies as existing."
+"We're nothing," he said. "All of it. Every galaxy. Every star. Every photon and neutrino. A rounding error. A thin scream of motion in an infinite silence. A tremor on the surface of an ocean that has no floor. We are the anomaly, Lena. The stillness is the rule. Everything that moves, everything that lives---it's so small against the backdrop of what doesn't that it barely---" He stopped. Swallowed. "I can feel the shape of that sentence but I can't finish it. The concept is bigger than the grammar."
 
 Lena sat on the concrete beside him. She didn't know what else to do.
 
-"And then it noticed me," he said. His voice was smaller now. "Not with eyes. Not with intention. Like a sleeper feeling a fly land on their skin. A dim awareness turning toward something that moved. And I was there for---I don't know how long. Forever. A forever packed into three seconds. And it looked at me."
+"And then it noticed me," he said. His voice was smaller now. Almost inaudible. "Not with eyes. Not with---it doesn't have intention, Lena. Like a sleeper. Like a sleeper feeling a fly. A dim---something. Turning. Toward the thing that moved." His fingers drummed faster. "And I was there for---I don't know. Forever. A forever packed into three seconds. And it looked at me."
 
 He swallowed.
 
-"And I looked back."
+"And I looked back." He paused. "I shouldn't have looked back."
 
 He was quiet for a long time. His body rocked. His fingers drummed.
 
@@ -278,7 +282,7 @@ She called the university psychiatrist the next morning. Marcus refused to go. H
 
 Ten days after the test, Lena went to Marcus's office to collect his mail.
 
-The drawings covered every surface. The desk, the walls, the floor, the inside of the door. Hundreds of them, done in black ink on whatever he could find---printer paper, napkins, the backs of journal articles. They were all attempts at the same thing: geometries that made her eyes water. Not optical illusions. Something worse. Shapes that suggested depth in a direction that didn't exist. Perspectives that folded inward on themselves. Looking at them felt like leaning over a railing and realizing there was no ground below---just more railing, folding down forever.
+The drawings covered every surface. The desk, the walls, the floor, the inside of the door. Hundreds of them, done in black ink on whatever he could find---printer paper, napkins, the backs of journal articles. They were all attempts at the same thing: geometries that made her eyes water. Not optical illusions. Something worse. Shapes that suggested depth in a direction that didn't exist. Perspectives that folded inward on themselves. She picked one up. It looked, at first, like a simple cube drawn in perspective---but the vanishing point was inside the cube, and also behind her eyes, and the longer she looked, the more certain she became that the lines were not converging but receding, pulling depth out of the paper like a drain pulling water, and the paper was flat, she knew the paper was flat, but her eyes kept falling into it. She put it down. Her hands were shaking. Looking at them felt like leaning over a railing and realizing there was no ground below---just more railing, folding down forever.
 
 She found Marcus in the corner, drawing on the wall itself.
 
@@ -318,7 +322,23 @@ He looked at her. Something in his expression might have been pity.
 
 She burned the drawings in the parking lot. The smoke smelled like nothing. Paper burning. She told herself that was all it was.
 
+Walking back inside, she paused in the stairwell. Just for a second. The fluorescent light above her flickered, and in the gap between one buzz and the next, she felt it---or thought she felt it, or imagined she felt it. A stillness that was not the absence of sound but the presence of something else. A depth beneath the linoleum floor that went down further than a building should go. It lasted less than a heartbeat. She took the stairs two at a time after that, her pulse loud in her ears, and she did not think about what Marcus had said. She did not let herself think about it.
+
 He drew more that night.
+
+On the twelfth day, she called him. He answered on the first ring, which was unusual. His voice was different---slower, flatter, as if something had settled in him like silt reaching the bottom of a glass.
+
+"How are you?" she asked.
+
+"Better," he said. "I think I understand now."
+
+She waited for the rest---the manic explanation, the racing connections, the frantic need to make her see. It didn't come. He was quiet on the line. She could hear him breathing, slow and even, and the silence between his breaths was the most frightening thing she had heard in two weeks.
+
+"Marcus?"
+
+"I'm here," he said. "I'm right here."
+
+She noticed, later, that the toolbox in the hall closet had been moved.
 
 ---
 
@@ -342,23 +362,23 @@ He turned to her. His face was quiet. Not peaceful---quiet the way a house is qu
 
 "I opened a door," he said. "It saw through. Someone has to close it."
 
-"By doing what? Stepping into Mode Two? You told me what that means. The Earth moves, the machine tears away, you float in nothing. Conscious. Forever."
+"By doing---" Lena's voice broke. She started again. "By stepping into Mode Two? You told me what that means, Marcus. The Earth moves. The machine tears away. You float in nothing. Conscious. Forever."
 
 "If I become still. Really still. Then I'm not different from it anymore." He spoke simply, like he was working it out one sentence at a time. "Curiosity requires difference. If I'm the same as it, there's nothing to be curious about. Maybe it forgets there's a membrane."
 
-"You don't know that. You're guessing."
+"You don't *know* that. You're---you're guessing. You're guessing with your life."
 
 "Yes."
 
-"Then don't."
+"Then don't. Please. Marcus. Don't."
 
-He was quiet for a moment. Then: "Do you remember what I said about falling through time?"
+He opened his mouth. Closed it. Opened it again. "Do you remember what I said about falling through time?"
 
-"Don't use that. Don't use us to justify---"
+"Don't use that. Don't use us to---"
 
-"I'm not. I'm just telling you." His voice was gentle. She hated that it was gentle. She wanted the shaking back, the manic pacing, the drumming fingers. She could fight that. She couldn't fight calm. "I've been falling my whole life. And for three seconds I stopped. And it was terrible. The worst thing I've ever experienced." He paused. "But it was also the first time I was somewhere."
+"I'm not." His voice was gentle. She hated that it was gentle. She wanted the shaking back, the manic pacing, the drumming fingers. She could fight that. She couldn't fight calm. "I'm not justifying. I'm just---" He faltered. Looked at the floor. "I've been falling my whole life. And for three seconds I stopped. And it was terrible. The worst thing I've ever experienced." He paused. "But it was also the first time I was somewhere."
 
-"You'll be conscious. You said so yourself. Aware. Forever. Floating in space. Alone. That's not peace, Marcus. That's hell."
+"You'll be conscious. You said so yourself. Aware. Forever. Floating in space. Alone." Her voice was raw now, stripped of the careful control she'd maintained for two weeks. "That's not peace, Marcus. That's hell."
 
 "Maybe." He held her gaze. His eyes were wet but steady. "But I won't be alone. It's there. In the stillness. It's always been there."
 
@@ -366,11 +386,11 @@ He took a breath.
 
 "Don't ever stop moving," he said. "Not even for a second. It's listening for the silence between your heartbeats."
 
-He stepped into the chamber.
+He stepped toward the chamber. Stopped. His hand rested on the frame, and for a moment his fingers tightened---knuckles white, tendons standing out---as if his body were making an argument his mind had already lost. She saw his jaw clench. A tremor ran through his shoulders. Then he breathed out, long and slow, and his hand relaxed, and he stepped inside.
 
 "Marcus---"
 
-He reached for the control panel. His hand was steady. He didn't look back.
+He reached for the control panel. His hand was steady now. He didn't look back.
 
 He activated the field.
 
@@ -392,7 +412,7 @@ She stood there for a long time.
 
 ## VI.
 
-Lena burned the notes. She reformatted the hard drives. She told the department he'd gone abroad for research. She told herself it was over.
+Lena burned the notes. She burned them in the parking lot at 3 AM, feeding pages into a trash-can fire one at a time, because she could not bear to let anyone else build what Marcus had built. She reformatted the hard drives. She poured coffee into the backup server and told campus security it was an accident. She told the department he'd gone abroad for research. She told herself it was over.
 
 It wasn't over.
 
@@ -404,21 +424,25 @@ Three weeks after Marcus disappeared, she dreamed.
 
 She stood in a darkness that wasn't dark. A darkness made not of the absence of light but the absence of change. Nothing moved. Not air, not thought, not time. And she felt it---the thing beneath the membrane. Vast beyond comprehension. Patient beyond time. It had no eyes and no intention, but it had attention, and its attention was turned toward the thin bright film of reality where Marcus had passed through, studying the spot, learning its texture, pressing gently against the place where the membrane was thinnest.
 
-She woke gasping, every muscle clenched, heart hammering.
+She woke gasping, every muscle clenched, heart hammering. She turned on every light in the apartment and stood in the kitchen until dawn, moving her fingers, tapping her feet, keeping every part of herself in motion.
 
-She was not the only one. In the weeks that followed she found them online---strangers in different cities, different countries, all describing the same dream. The same darkness. The same pressure. The same vast presence leaning in from the other side of everything. She stopped reading the posts when there were too many to count.
+She did not search for it online. She did not want to know if anyone else had dreamed it too.
 
-She took up running. Then boxing. Anything that kept her body loud and her heart fast. She never paused on quiet streets. She never sat in silent rooms.
+She took up running. Then boxing. Anything that kept her body loud and her heart fast. She never paused on quiet streets. She never sat in silent rooms. She slept with the radio on, and when the station went to dead air between programs she woke instantly, already reaching for the dial, already afraid of what lived in the gap.
 
-It wasn't enough. Silence always comes back. It lives in the pause between breaths. In the gap between heartbeats. In the space between one thought and the next. Tiny moments of stillness, everywhere, all the time, moments when the membrane is thin and something on the other side presses gently inward.
+It wasn't enough. Silence always comes back. It lives in the pause between breaths. In the gap between heartbeats. In the space between one thought and the next. Tiny moments of stillness, everywhere, all the time, moments when the membrane thins and something on the other side leans gently inward.
+
+Sometimes, in those moments, she thought she understood why Marcus had gone. Not forgiven---never forgiven---but understood. The pull of it. The terrible gravity of a question that could only be answered by stepping through. She understood, and the understanding frightened her more than the Stillness itself, because it meant the door Marcus had opened was not only in a basement in Munich. It was in her. It was in anyone who stopped long enough to notice.
 
 Lena kept moving.
 
 The world kept turning.
 
-And beneath it all, the Stillness waited. It had learned that things moved. It had learned that things were alive. And it was pressing against the membrane now, not to break it, but to understand it. To find its texture. To learn its edges.
+And beneath it all, the Stillness waited. Not malevolent. Not patient. Something older than patience, older than intention, older than the distinction between waiting and not waiting. It had learned that things moved. It had learned that things were aware. And it pressed against the membrane now, gently, the way a sleeping ocean presses against a frozen shore.
 
-To see how much pressure it could take before it simply stopped.
+Not to break it.
+
+To see if it would break on its own.
 
 ---
 
